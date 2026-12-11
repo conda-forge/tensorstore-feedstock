@@ -57,6 +57,10 @@ build --noenable_bzlmod
 build --define=with_cross_compiler_support=true
 build --local_cpu_resources=${CPU_COUNT}
 build --cpu=${TARGET_CPU}
+# This file replaces upstream's .bazelrc, so carry over its C++ standard
+# (C++20 since 0.1.87).
+build --cxxopt=-std=c++20
+build --host_cxxopt=-std=c++20
 EOF
 
 # replace bundled baselisk with a simpler forwarder to our own bazel in build prefix
