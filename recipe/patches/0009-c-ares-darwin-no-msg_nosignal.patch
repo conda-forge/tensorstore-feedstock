@@ -1,8 +1,8 @@
 diff --git a/third_party/c_ares/config/darwin.h b/third_party/c_ares/config/darwin.h
+index 5f06c17..d98878e 100644
 --- a/third_party/c_ares/config/darwin.h
 +++ b/third_party/c_ares/config/darwin.h
 @@ -213,7 +213,7 @@
- /* Define to 1 if you have the AvailabilityMacros.h header file. */
  #define HAVE_AVAILABILITYMACROS_H 1
  
  /* Define to 1 if you have the MSG_NOSIGNAL flag. */
